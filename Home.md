@@ -8,7 +8,7 @@ To log happiness, let's associate button 1 with negative feelings and button 2 w
 
 At every 30 minute alarm, reflect back the past 30 minutes. Press the button 1 if your feeling is negative. Press the button 2 if your feeling is positive.
 
-You can also press button 1 or button 2 at any time if you missed the alarm. 
+You can also press button 1 or button 2 at any time if you missed the alarm.
 
 # Bottom side (button side)
 
@@ -45,6 +45,6 @@ You could attach strap. Recommendation is to attach string on pcb hole near the 
 
 ![Strap](img/HWv1.0_strap.JPG)
 
-[How to (re-)flash firmware](flashing-firmware)
-[[flash_firmware]]
+# (Re-)Flashing firmware
 
+Refer [[(Re-)Flashing-Firmware]] page.
