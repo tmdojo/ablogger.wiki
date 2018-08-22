@@ -31,14 +31,16 @@ ablogger.ino is the firmware sketch.
 
 From menu Sketch -> Include library -> Manage Libraries...
 
-Search for "RTClib" and install "RTClib by Adafruit"
-Search for "RTCZero" and install "RTCZero by Arduino"
+* Search for "RTClib" and install "RTClib by Adafruit"
+* Search for "RTCZero" and install "RTCZero by Arduino"
 
 ## Flash
 
 Open ablogger.ino in Arduino IDE.
 From Tools -> Board:, choose "Adafruit Feather M0 Express".
 From Tools -> Port, choose appropriate port number.
+
+Make sure the device is in bootloader mode (Double-click Reset button and red LED is pulsing.)
 
 Now you can select Sketch -> Upload
 
