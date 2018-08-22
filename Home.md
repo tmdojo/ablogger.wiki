@@ -44,3 +44,7 @@ Press the button and the device would save current timestamp along with "2" and 
 You could attach strap. Recommendation is to attach string on pcb hole near the battery (where cable come out of battery).
 
 ![Strap](img/HWv1.0_strap.JPG)
+
+[How to (re-)flash firmware](flashing-firmware)
+[[flash_firmware]]
+
