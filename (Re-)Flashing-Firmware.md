@@ -33,6 +33,7 @@ From menu Sketch -> Include library -> Manage Libraries...
 
 * Search for "RTClib" and install "RTClib by Adafruit"
 * Search for "RTCZero" and install "RTCZero by Arduino"
+* Search for "SD" and update "SD by Arduino, Sparkfun" to the latest
 
 ## Flash
 
@@ -41,8 +42,10 @@ From Tools -> Board:, choose "Adafruit Feather M0 Express".
 From Tools -> Port, choose appropriate port number.
 
 Make sure the device is in bootloader mode (Double-click Reset button and red LED is pulsing.)
+Press '1' button on the device and keep pressing until upload is completed so that RTC is updated.
 
 Now you can select Sketch -> Upload
 
 It should compile the new firmware and flash the device.
 Note that RTC on A/B logger is set to PC's time at time of compilation.
+Note that you mush press&hold '1' button until upload is completed.
